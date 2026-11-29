@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="윤찬곤’s Korean 10AX class portfolio."><title>Lesson 1 | 윤찬곤 Korean 10AX</title><link rel="stylesheet" href="design.css"></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="윤찬곤’s Korean 10AX class portfolio."><title>Lesson 1 | 윤찬곤 Korean 10AX</title><link rel="stylesheet" href="design.css"><style>
+.vocab-tooltip { position: relative; display: inline-block; }
+.vocab-tooltip button { border: 0; padding: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.vocab-tooltip [role="tooltip"] { position: absolute; z-index: 2; left: 0; bottom: 100%; width: max-content; max-width: 11rem; padding: .35rem .55rem; border-radius: .3rem; background: #243748; color: white; font-size: .85rem; line-height: 1.35; opacity: 0; pointer-events: none; }
+.vocab-tooltip:hover [role="tooltip"], .vocab-tooltip:focus-within [role="tooltip"] { opacity: 1; pointer-events: auto; }
+</style></head>
 <body><header><a class="brand" href="index.html">윤찬곤 Korean 10AX</a><nav aria-label="Main navigation"><a class="nav-button" href="index.html">Introduction</a><a class="nav-button" href="writing.html" aria-current="page">Writing</a><a class="nav-button" href="reflection.html">Reflection</a><a class="nav-button" href="interview.html">Interview</a></nav></header>
 <main><p class="breadcrumb"><a href="writing.html">Writing assignments</a> / Lesson 1</p><article class="lesson" id="lesson-1">
 <div class="lesson-heading"><h1>Lesson 1 <span lang="ko">· 내가 좋아하는 계절</span></h1></div>
@@ -17,7 +22,14 @@
 <p>저는 제일 좋아하는 계절이 여름입니다. 여름은 학교에 안 다녀서 행복한 계절입니다.</p>
 <p>또 여름 음악을 많이 좋아해요. 클은 여름 음악을 제일 잘 불러요. 여름에 “애상” 음악 많이 들었다</p>
 <p>다른 계절보다 여름에 먹는 음식을 안 밖합니다. 하지만 여름에는 아이스크림을 더 많이 먹었습니다.</p>
-<p>저는 남부 캘리포니아에 살고 있습니다. 제가 사는 도시는 다이만바입니다. 이 도시의 여름의 <strong>계절적 특징</strong>은 너무 더운 날씨입니다. 하지만 한국보다 제가 사는 도시는 그만큼 <strong>습하지 않았습니다</strong>. 그래서 여름에는 제가 사는 도시에서 <strong>여행하기가</strong> 더 편했습니다.</p></section>
+<p>저는 남부 캘리포니아에 살고 있습니다. 제가 사는 도시는 다이만바입니다. 이 도시의 여름의 <span class="vocab-tooltip"><button type="button" aria-describedby="vocab-1"><strong>계절적 특징</strong></button><span id="vocab-1" role="tooltip" lang="en">seasonal characteristics</span></span>은 너무 더운 날씨입니다. 하지만 한국보다 제가 사는 도시는 그만큼 <span class="vocab-tooltip"><button type="button" aria-describedby="vocab-2"><strong>습하지 않았습니다</strong></button><span id="vocab-2" role="tooltip" lang="en">it wasn’t humid</span></span>. 그래서 여름에는 제가 사는 도시에서 <span class="vocab-tooltip"><button type="button" aria-describedby="vocab-3"><strong>여행하기가</strong></button><span id="vocab-3" role="tooltip" lang="en">traveling (the subject of the sentence)</span></span> 더 편했습니다.</p></section>
 </div>
 <figure><img src="Lesson_1_Picture.jpg" alt="A beach with palm trees and people by the ocean at sunset" width="1200" height="800" loading="lazy"><figcaption lang="ko">여름 바다</figcaption></figure>
-</article><div class="page-buttons"><a class="button" href="writing.html">All writing assignments</a><a class="button" href="lesson-2.html">Next lesson</a></div></main><footer><span>윤찬곤 · Korean 10AX</span><a href="index.html">Introduction</a></footer></body></html>
+</article><div class="page-buttons"><a class="button" href="writing.html">All writing assignments</a><a class="button" href="lesson-2.html">Next lesson</a></div></main><footer><span>윤찬곤 · Korean 10AX</span><a href="index.html">Introduction</a></footer><script>
+document.querySelectorAll('.vocab-tooltip button').forEach(button => {
+  button.addEventListener('click', () => button.focus());
+  button.addEventListener('keydown', event => {
+    if (event.key === 'Escape') button.blur();
+  });
+});
+</script></body></html>
